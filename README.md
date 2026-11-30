@@ -1,12 +1,14 @@
 # Cashly – Testes Automatizados com Playwright
 
 **Aluno(a):**
-Mariana Cecília da Silva Melo
-Alexander Emanuel de Souza Matos
-José Elias do nascimento neto
-João Victor da Silva
-Joás Fortunato de Lima Silva
-Andressa Maria de Andrade Silva
+
+- Mariana Cecília da Silva Melo
+- Alexander Emanuel de Souza Matos
+- José Elias do Nascimento Neto
+- João Victor da Silva
+- Joás Fortunato de Lima Silva
+- Andressa Maria de Andrade Silva
+
 **Disciplina:** Engenharia de Requisitos, Teste e Qualidade de Software
 **Curso:** ADS – 4º período – 2026.2
 **Docente:** William Ferreira de Barros
