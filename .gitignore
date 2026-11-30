@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Node.js
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+
+# Arquivos privados
+.env
